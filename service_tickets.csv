@@ -1,0 +1,5 @@
+ticket_id,issue,priority,sla_hours,team_workload
+INC001,Login Failure,High,2,85
+INC002,Payment Gateway Error,Medium,6,40
+INC003,Application Crash,High,3,90
+INC004,Report Generation Issue,Low,12,30
